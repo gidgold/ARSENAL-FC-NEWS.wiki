@@ -1,0 +1,1 @@
+![arsenal](http://www.dailymail.co.uk/sport/football/article-3838443/Arsenal-stars-train-ahead-Swansea-visit-Alex-Iwobi-reveals-pride-coming-ranks.html)
